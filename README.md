@@ -2,7 +2,7 @@
 
 Short, practical references for the patterns data engineers use every week. Free to use and share (CC BY 4.0).
 
-Made by [Midwest Data Guy](https://midwestdataguy.com), where you practise each of these hands-on, with real SQL, Python, Spark and dbt running in your browser.
+Made by [Midwest Data Guy](https://midwestdataguy.com), where you practice each of these hands-on, with real SQL, Python, Spark and dbt running in your browser.
 
 | Cheat sheet | What's in it |
 | --- | --- |

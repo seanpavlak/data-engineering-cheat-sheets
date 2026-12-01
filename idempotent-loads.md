@@ -59,4 +59,4 @@ WHEN NOT MATCHED THEN INSERT *;
 
 ---
 
-Longer explanation: [What is an idempotent data pipeline?](https://midwestdataguy.com/articles/idempotent-data-pipeline) · Practise it: [Pipelines](https://midwestdataguy.com/course/pipelines) on Midwest Data Guy
+Longer explanation: [What is an idempotent data pipeline?](https://midwestdataguy.com/articles/idempotent-data-pipeline) · Practice it: [Pipelines](https://midwestdataguy.com/course/pipelines) on Midwest Data Guy

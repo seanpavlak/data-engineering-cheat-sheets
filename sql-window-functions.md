@@ -44,7 +44,7 @@ amount / SUM(amount) OVER (PARTITION BY account)                                
 
 With an `ORDER BY` and no frame, most databases use `RANGE BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW`, so rows with the same sort value are added together. Use `ROWS` when you mean "this many rows".
 
-## Looking at neighbours
+## Looking at neighbors
 
 ```sql
 LAG(amount) OVER (PARTITION BY account ORDER BY day)        -- previous row's value
@@ -74,4 +74,4 @@ GROUP BY user_id, grp;
 
 ---
 
-Longer explanation: [ROW_NUMBER vs RANK vs DENSE_RANK](https://midwestdataguy.com/articles/row-number-vs-rank-vs-dense-rank) · Practise it: [Window Functions](https://midwestdataguy.com/course/sql/window-functions) on Midwest Data Guy
+Longer explanation: [ROW_NUMBER vs RANK vs DENSE_RANK](https://midwestdataguy.com/articles/row-number-vs-rank-vs-dense-rank) · Practice it: [Window Functions](https://midwestdataguy.com/course/sql/window-functions) on Midwest Data Guy

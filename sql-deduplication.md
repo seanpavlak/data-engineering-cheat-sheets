@@ -53,4 +53,4 @@ Real duplicates usually differ somewhere (a load time, a file name), so `DISTINC
 
 ---
 
-Longer explanation: [Remove duplicates and keep the latest](https://midwestdataguy.com/articles/sql-remove-duplicates-keep-latest) · Practise it: [Messy Data](https://midwestdataguy.com/course/sql/messy-data) on Midwest Data Guy
+Longer explanation: [Remove duplicates and keep the latest](https://midwestdataguy.com/articles/sql-remove-duplicates-keep-latest) · Practice it: [Messy Data](https://midwestdataguy.com/course/sql/messy-data) on Midwest Data Guy

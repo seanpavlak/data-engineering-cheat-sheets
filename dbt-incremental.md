@@ -47,4 +47,4 @@ dbt build -s orders+                  # model, its tests, and everything downstr
 
 ---
 
-Longer explanation: [How do dbt incremental models work?](https://midwestdataguy.com/articles/dbt-incremental-models) · Practise it: [dbt](https://midwestdataguy.com/course/sql/dbt) on Midwest Data Guy
+Longer explanation: [How do dbt incremental models work?](https://midwestdataguy.com/articles/dbt-incremental-models) · Practice it: [dbt](https://midwestdataguy.com/course/sql/dbt) on Midwest Data Guy

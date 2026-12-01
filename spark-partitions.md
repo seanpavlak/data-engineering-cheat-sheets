@@ -6,7 +6,7 @@ A DataFrame is split into **partitions**. One task processes one partition, and 
 
 | | `repartition(n)` | `coalesce(n)` |
 | --- | --- | --- |
-| Shuffle | Full shuffle | None (merges neighbours) |
+| Shuffle | Full shuffle | None (merges neighbors) |
 | Can increase partitions | Yes | No |
 | Partition sizes | Even | Can be uneven |
 | By column | `repartition("key")` | No |
@@ -45,4 +45,4 @@ OPTIMIZE events;   -- Delta Lake: compact small files after the fact
 
 ---
 
-Longer explanation: [Repartition vs coalesce in Spark](https://midwestdataguy.com/articles/spark-repartition-vs-coalesce) · Practise it: [Apache Spark](https://midwestdataguy.com/course/engines-and-lakehouse/apache-spark) on Midwest Data Guy
+Longer explanation: [Repartition vs coalesce in Spark](https://midwestdataguy.com/articles/spark-repartition-vs-coalesce) · Practice it: [Apache Spark](https://midwestdataguy.com/course/engines-and-lakehouse/apache-spark) on Midwest Data Guy

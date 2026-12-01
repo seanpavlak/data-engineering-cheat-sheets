@@ -49,4 +49,4 @@ ALTER TABLE sales SET TBLPROPERTIES (
 
 ---
 
-Longer explanation: [Delta Lake time travel and VACUUM](https://midwestdataguy.com/articles/delta-lake-time-travel-vacuum) · Practise it: [Delta Lake](https://midwestdataguy.com/course/engines-and-lakehouse/delta-lake) on Midwest Data Guy
+Longer explanation: [Delta Lake time travel and VACUUM](https://midwestdataguy.com/articles/delta-lake-time-travel-vacuum) · Practice it: [Delta Lake](https://midwestdataguy.com/course/engines-and-lakehouse/delta-lake) on Midwest Data Guy
